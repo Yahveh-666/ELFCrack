@@ -5,7 +5,7 @@
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![No Root](https://img.shields.io/badge/root-not%20required-success.svg)]()
 
-**ELFCrack** is a binary analysis framework written in Python for Termux (no root required) that bundles **24 modules** for reversing, forensics, DLP and malware analysis into a single interactive CLI with a Metasploit-style menu. Each module ships with an extended guide, and every module exposes both a **normal** and a **full** execution mode.
+**ELFCrack** is a binary analysis framework written in Python for Termux (no root required) that bundles **24 modules** for reversing, forensics, DLP and DLP analysis into a single interactive CLI with a Metasploit-style menu. Each module ships with an extended guide, and every module exposes both a **normal** and a **full** execution mode.
 
 ---
 
@@ -85,7 +85,16 @@
 ```bash
 pkg update && pkg upgrade
 pkg install python binutils radare2 file
-git clone https://github.com/Yahveh-007/elfcrack.git
+git clone https://github.com/Yahveh-666/ELFCrack.git
 cd elfcrack
 chmod +x install.sh
 ./install.sh
+
+```
+### Kali Linux / Debian / Ubuntu
+```bash
+apt update && apt upgrade -y
+git clone https://github.com/Yahveh-666/ELFCrack.git
+cd ELFCrack
+bash install.sh
+python3 v7.0-elfcrack.py

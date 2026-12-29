@@ -1,0 +1,22 @@
+# ============================================
+# ELFCrack v7.0 - Dependencies
+# ============================================
+#
+# IMPORTANT:
+# ELFCrack has NO mandatory Python dependencies.
+# The entire codebase uses only the standard library:
+#   os, sys, re, math, shutil, hashlib, subprocess, datetime
+#
+# The following are OPTIONAL. Uncomment only what you need.
+# ============================================
+
+# ---- binwalk module [18]: detect embedded files ----
+binwalk
+
+# ---- yara module [19]: rule-based scanning (pip alternative) ----
+yara-python
+
+# ---- Development utilities (not needed in production) ----
+pytest
+flake8
+black
